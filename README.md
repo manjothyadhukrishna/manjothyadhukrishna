@@ -28,6 +28,7 @@ I bring strong root-cause troubleshooting, quality monitoring, and process disci
 | **Power BI** | 120-Year Olympic Athletes | Star-schema data model and historical athlete performance dashboard |
 | **Excel** | Healthcare Expenditure Analysis | Cleaned and analyzed healthcare spending trends with pivot tables and charts |
 
+🔗 [120-Year Olympic Athletes](https://github.com/manjothyadhukrishna/Olympic-History-Analysis-and-BMI-Trends)
 ## Technical Expertise
 
 **BI & Visualization**  
@@ -47,4 +48,4 @@ I bring strong root-cause troubleshooting, quality monitoring, and process disci
 ## Let's Connect
 Looking for a detail-oriented **Data Analyst Intern** or junior analyst? Feel free to reach out!
 
-🔗 [View Project](YOUR_PROJECT_LINK)
+
