@@ -46,4 +46,5 @@ I bring strong root-cause troubleshooting, quality monitoring, and process disci
 
 ## Let's Connect
 Looking for a detail-oriented **Data Analyst Intern** or junior analyst? Feel free to reach out!
+
 🔗 [View Project](YOUR_PROJECT_LINK)
