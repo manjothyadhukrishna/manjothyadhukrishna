@@ -1,16 +1,48 @@
-## Hi there 👋
+<!-- Header Banner (like the blue/purple wave on the page) -->
+![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=180&section=header&text=Yadhukrishna%20M&fontSize=42&fontColor=fff&desc=Aspiring%20Data%20Analyst%20|%20SQL%20•%20Power%20BI%20•%20Excel%20•%20Python&descAlignY=70)
 
-<!--
-**manjothyadhukrishna/manjothyadhukrishna** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<!-- Animated Typing Text -->
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2196F3&center=true&vCenter=true&width=500&lines=Turning+Raw+Data+into+Insights;Power+BI+%7C+SQL+%7C+Excel+%7C+Python;Open+to+Data+Analyst+Internships)](https://git.io/typing-svg)
 
-Here are some ideas to get you started:
+<!-- Social Buttons -->
+<p align="center">
+  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:manjothyadhukrishna@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+I am an **Aspiring Data Analyst** transitioning from a background in **Electronics Engineering & Manufacturing Operations** (currently a Machine Operator at Keltron, previously a Production Supervisor). 
+
+I bring strong root-cause troubleshooting, quality monitoring, and process discipline into data analytics—turning raw data into clear, actionable business insights using SQL, Excel, Power BI, and Python.
+
+- Currently pursuing **Data Analytics** through Entri
+- Open to **Entry-Level Data Analyst roles & Internships**
+- Based in **Kerala, India**
+
+## Featured Projects
+
+| Tool | Project | Description |
+| :--- | :--- | :--- |
+| **MySQL** | Customer Churn Analysis | Explored churn drivers, customer segments, and retention metrics using SQL queries |
+| **Power BI** | Sales & Profitability Report | Interactive dashboard tracking revenue, profit margins, and regional performance |
+| **Power BI** | 120-Year Olympic Athletes | Star-schema data model and historical athlete performance dashboard |
+| **Excel** | Healthcare Expenditure Analysis | Cleaned and analyzed healthcare spending trends with pivot tables and charts |
+
+## Technical Expertise
+
+**BI & Visualization**  
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Excel](https://img.shields.io/badge/Microsoft%20Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![DAX](https://img.shields.io/badge/DAX-0078D4?style=for-the-badge)
+
+**Programming & Databases**  
+![SQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Seaborn](https://img.shields.io/badge/Seaborn-3776AB?style=for-the-badge)
+
+**Core Skills:** Data Cleaning, Power Query, ETL, Data Modeling, KPI Design, Exploratory Data Analysis (EDA)
+
+## Let's Connect
+Looking for a detail-oriented **Data Analyst Intern** or junior analyst? Feel free to reach out!
